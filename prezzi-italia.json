@@ -536,7 +536,7 @@
     "prezzi": [
       {
         "tipo": "Benzina",
-        "prezzo": 2.119,
+        "prezzo": 2.156,
         "modalita": "Servito"
       },
       {
@@ -546,7 +546,7 @@
       },
       {
         "tipo": "Gasolio",
-        "prezzo": 2.379,
+        "prezzo": 2.422,
         "modalita": "Servito"
       },
       {
@@ -556,12 +556,12 @@
       },
       {
         "tipo": "Hi-Q Diesel",
-        "prezzo": 2.429,
+        "prezzo": 2.672,
         "modalita": "Servito"
       },
       {
         "tipo": "Hi-Q Diesel",
-        "prezzo": 2.379,
+        "prezzo": 2.429,
         "modalita": "Self"
       }
     ]
@@ -8161,22 +8161,22 @@
     "prezzi": [
       {
         "tipo": "Benzina",
-        "prezzo": 1.929,
+        "prezzo": 1.909,
         "modalita": "Servito"
       },
       {
         "tipo": "Benzina",
-        "prezzo": 1.879,
+        "prezzo": 1.859,
         "modalita": "Self"
       },
       {
         "tipo": "Gasolio",
-        "prezzo": 2.199,
+        "prezzo": 2.179,
         "modalita": "Servito"
       },
       {
         "tipo": "Gasolio",
-        "prezzo": 2.149,
+        "prezzo": 2.129,
         "modalita": "Self"
       },
       {
@@ -10345,7 +10345,7 @@
     "prezzi": [
       {
         "tipo": "Benzina",
-        "prezzo": 1.859,
+        "prezzo": 1.849,
         "modalita": "Self"
       },
       {
@@ -11519,7 +11519,7 @@
     "prezzi": [
       {
         "tipo": "Benzina",
-        "prezzo": 1.844,
+        "prezzo": 1.839,
         "modalita": "Self"
       },
       {
@@ -11565,7 +11565,7 @@
     "prezzi": [
       {
         "tipo": "Benzina",
-        "prezzo": 1.834,
+        "prezzo": 1.829,
         "modalita": "Self"
       },
       {
@@ -16039,7 +16039,7 @@
       },
       {
         "tipo": "Benzina",
-        "prezzo": 1.819,
+        "prezzo": 1.804,
         "modalita": "Self"
       },
       {
@@ -16049,7 +16049,7 @@
       },
       {
         "tipo": "Gasolio",
-        "prezzo": 2.069,
+        "prezzo": 2.059,
         "modalita": "Self"
       },
       {
@@ -16059,7 +16059,7 @@
       },
       {
         "tipo": "Gasolio artico",
-        "prezzo": 2.139,
+        "prezzo": 2.129,
         "modalita": "Self"
       }
     ]
@@ -16485,12 +16485,12 @@
     "prezzi": [
       {
         "tipo": "Benzina",
-        "prezzo": 1.849,
+        "prezzo": 1.839,
         "modalita": "Self"
       },
       {
         "tipo": "Gasolio",
-        "prezzo": 2.099,
+        "prezzo": 2.077,
         "modalita": "Self"
       },
       {
@@ -26477,12 +26477,12 @@
     "prezzi": [
       {
         "tipo": "Benzina",
-        "prezzo": 1.839,
+        "prezzo": 1.82,
         "modalita": "Self"
       },
       {
         "tipo": "Gasolio",
-        "prezzo": 2.115,
+        "prezzo": 2.079,
         "modalita": "Self"
       }
     ]
@@ -28286,7 +28286,7 @@
       },
       {
         "tipo": "Gasolio",
-        "prezzo": 2.113,
+        "prezzo": 2.109,
         "modalita": "Servito"
       }
     ]
@@ -30730,12 +30730,12 @@
       },
       {
         "tipo": "Gasolio",
-        "prezzo": 1.999,
+        "prezzo": 2.069,
         "modalita": "Servito"
       },
       {
         "tipo": "Gasolio",
-        "prezzo": 1.999,
+        "prezzo": 2.069,
         "modalita": "Self"
       }
     ]
@@ -38088,12 +38088,12 @@
     "prezzi": [
       {
         "tipo": "Benzina",
-        "prezzo": 1.819,
+        "prezzo": 1.809,
         "modalita": "Self"
       },
       {
         "tipo": "Gasolio",
-        "prezzo": 2.069,
+        "prezzo": 2.059,
         "modalita": "Self"
       }
     ]
@@ -41228,12 +41228,12 @@
     "prezzi": [
       {
         "tipo": "Benzina",
-        "prezzo": 2.079,
+        "prezzo": 2.069,
         "modalita": "Servito"
       },
       {
         "tipo": "Benzina",
-        "prezzo": 1.839,
+        "prezzo": 1.829,
         "modalita": "Self"
       },
       {
@@ -50327,22 +50327,22 @@
     "prezzi": [
       {
         "tipo": "Benzina",
-        "prezzo": 1.939,
+        "prezzo": 1.949,
         "modalita": "Servito"
       },
       {
         "tipo": "Benzina",
-        "prezzo": 1.939,
+        "prezzo": 1.949,
         "modalita": "Self"
       },
       {
         "tipo": "Gasolio",
-        "prezzo": 2.169,
+        "prezzo": 2.189,
         "modalita": "Servito"
       },
       {
         "tipo": "Gasolio",
-        "prezzo": 2.169,
+        "prezzo": 2.189,
         "modalita": "Self"
       },
       {
@@ -55185,7 +55185,7 @@
     "prezzi": [
       {
         "tipo": "Benzina",
-        "prezzo": 1.844,
+        "prezzo": 1.864,
         "modalita": "Servito"
       },
       {
@@ -55905,12 +55905,12 @@
     "prezzi": [
       {
         "tipo": "Benzina",
-        "prezzo": 1.819,
+        "prezzo": 1.844,
         "modalita": "Self"
       },
       {
         "tipo": "Gasolio",
-        "prezzo": 2.089,
+        "prezzo": 2.059,
         "modalita": "Self"
       },
       {
@@ -57305,7 +57305,7 @@
     "prezzi": [
       {
         "tipo": "Benzina",
-        "prezzo": 1.927,
+        "prezzo": 1.957,
         "modalita": "Servito"
       },
       {
@@ -57320,7 +57320,7 @@
       },
       {
         "tipo": "Gasolio",
-        "prezzo": 2.221,
+        "prezzo": 2.199,
         "modalita": "Self"
       }
     ]
@@ -62244,12 +62244,12 @@
     "prezzi": [
       {
         "tipo": "Benzina",
-        "prezzo": 1.909,
+        "prezzo": 1.889,
         "modalita": "Self"
       },
       {
         "tipo": "Gasolio",
-        "prezzo": 2.209,
+        "prezzo": 2.129,
         "modalita": "Self"
       }
     ]
@@ -65597,22 +65597,22 @@
     "prezzi": [
       {
         "tipo": "Benzina",
-        "prezzo": 1.84,
+        "prezzo": 1.845,
         "modalita": "Servito"
       },
       {
         "tipo": "Benzina",
-        "prezzo": 1.84,
+        "prezzo": 1.845,
         "modalita": "Self"
       },
       {
         "tipo": "Gasolio",
-        "prezzo": 2.07,
+        "prezzo": 2.095,
         "modalita": "Servito"
       },
       {
         "tipo": "Gasolio",
-        "prezzo": 2.07,
+        "prezzo": 2.095,
         "modalita": "Self"
       }
     ]
@@ -69606,7 +69606,7 @@
       },
       {
         "tipo": "GPL",
-        "prezzo": 0.879,
+        "prezzo": 0.869,
         "modalita": "Servito"
       },
       {
@@ -71347,12 +71347,12 @@
     "prezzi": [
       {
         "tipo": "Benzina",
-        "prezzo": 1.858,
+        "prezzo": 1.868,
         "modalita": "Servito"
       },
       {
         "tipo": "Benzina",
-        "prezzo": 1.858,
+        "prezzo": 1.868,
         "modalita": "Self"
       },
       {
@@ -71431,22 +71431,22 @@
     "prezzi": [
       {
         "tipo": "Benzina",
-        "prezzo": 1.889,
+        "prezzo": 1.879,
         "modalita": "Servito"
       },
       {
         "tipo": "Benzina",
-        "prezzo": 1.889,
+        "prezzo": 1.879,
         "modalita": "Self"
       },
       {
         "tipo": "Gasolio",
-        "prezzo": 2.159,
+        "prezzo": 2.139,
         "modalita": "Servito"
       },
       {
         "tipo": "Gasolio",
-        "prezzo": 2.159,
+        "prezzo": 2.139,
         "modalita": "Self"
       }
     ]
@@ -84402,22 +84402,22 @@
     "prezzi": [
       {
         "tipo": "Benzina",
-        "prezzo": 1.889,
+        "prezzo": 1.899,
         "modalita": "Self"
       },
       {
         "tipo": "Gasolio",
-        "prezzo": 2.129,
+        "prezzo": 2.139,
         "modalita": "Self"
       },
       {
         "tipo": "Hi-Q Diesel",
-        "prezzo": 2.429,
+        "prezzo": 2.439,
         "modalita": "Self"
       },
       {
         "tipo": "HiQ Perform+",
-        "prezzo": 2.189,
+        "prezzo": 2.199,
         "modalita": "Self"
       }
     ]
@@ -102276,7 +102276,7 @@
       },
       {
         "tipo": "Benzina",
-        "prezzo": 1.87,
+        "prezzo": 1.9,
         "modalita": "Self"
       },
       {
@@ -102286,7 +102286,7 @@
       },
       {
         "tipo": "Gasolio",
-        "prezzo": 2.16,
+        "prezzo": 2.19,
         "modalita": "Self"
       },
       {
@@ -106422,22 +106422,22 @@
     "prezzi": [
       {
         "tipo": "Benzina",
-        "prezzo": 1.917,
+        "prezzo": 1.897,
         "modalita": "Servito"
       },
       {
         "tipo": "Benzina",
-        "prezzo": 1.917,
+        "prezzo": 1.897,
         "modalita": "Self"
       },
       {
         "tipo": "Gasolio",
-        "prezzo": 2.218,
+        "prezzo": 2.198,
         "modalita": "Servito"
       },
       {
         "tipo": "Gasolio",
-        "prezzo": 2.218,
+        "prezzo": 2.198,
         "modalita": "Self"
       }
     ]
@@ -108745,7 +108745,7 @@
       },
       {
         "tipo": "Benzina",
-        "prezzo": 1.875,
+        "prezzo": 2.095,
         "modalita": "Self"
       },
       {
@@ -108755,7 +108755,7 @@
       },
       {
         "tipo": "Gasolio",
-        "prezzo": 2.135,
+        "prezzo": 2.355,
         "modalita": "Self"
       },
       {
@@ -108765,7 +108765,7 @@
       },
       {
         "tipo": "Blue Diesel",
-        "prezzo": 2.235,
+        "prezzo": 2.455,
         "modalita": "Self"
       }
     ]
@@ -114810,11 +114810,6 @@
       },
       {
         "tipo": "Benzina WR 100",
-        "prezzo": 2.295,
-        "modalita": "Servito"
-      },
-      {
-        "tipo": "Benzina WR 100",
         "prezzo": 2.195,
         "modalita": "Self"
       }
@@ -120672,12 +120667,12 @@
       },
       {
         "tipo": "Gasolio",
-        "prezzo": 2.089,
+        "prezzo": 2.059,
         "modalita": "Servito"
       },
       {
         "tipo": "Gasolio",
-        "prezzo": 2.089,
+        "prezzo": 2.059,
         "modalita": "Self"
       }
     ]
@@ -129207,7 +129202,7 @@
       },
       {
         "tipo": "Benzina",
-        "prezzo": 1.885,
+        "prezzo": 1.875,
         "modalita": "Self"
       },
       {
@@ -129217,7 +129212,7 @@
       },
       {
         "tipo": "Gasolio",
-        "prezzo": 2.145,
+        "prezzo": 2.135,
         "modalita": "Self"
       },
       {
@@ -129237,7 +129232,7 @@
       },
       {
         "tipo": "Blue Diesel",
-        "prezzo": 2.245,
+        "prezzo": 2.235,
         "modalita": "Self"
       }
     ]
@@ -130607,17 +130602,17 @@
     "prezzi": [
       {
         "tipo": "Benzina",
-        "prezzo": 1.794,
+        "prezzo": 1.789,
         "modalita": "Self"
       },
       {
         "tipo": "Gasolio",
-        "prezzo": 2.069,
+        "prezzo": 2.064,
         "modalita": "Self"
       },
       {
         "tipo": "HVO",
-        "prezzo": 2.069,
+        "prezzo": 2.064,
         "modalita": "Self"
       }
     ]
@@ -132225,22 +132220,22 @@
     "prezzi": [
       {
         "tipo": "Benzina",
-        "prezzo": 1.919,
+        "prezzo": 1.929,
         "modalita": "Servito"
       },
       {
         "tipo": "Benzina",
-        "prezzo": 1.919,
+        "prezzo": 1.929,
         "modalita": "Self"
       },
       {
         "tipo": "Gasolio",
-        "prezzo": 2.179,
+        "prezzo": 2.169,
         "modalita": "Servito"
       },
       {
         "tipo": "Gasolio",
-        "prezzo": 2.179,
+        "prezzo": 2.169,
         "modalita": "Self"
       },
       {
@@ -133924,7 +133919,7 @@
     "prezzi": [
       {
         "tipo": "Benzina",
-        "prezzo": 1.87,
+        "prezzo": 2.07,
         "modalita": "Servito"
       },
       {
@@ -133934,7 +133929,7 @@
       },
       {
         "tipo": "Gasolio",
-        "prezzo": 2.13,
+        "prezzo": 2.33,
         "modalita": "Servito"
       },
       {
@@ -133949,7 +133944,7 @@
       },
       {
         "tipo": "Blue Diesel",
-        "prezzo": 2.23,
+        "prezzo": 2.43,
         "modalita": "Servito"
       },
       {
@@ -135384,22 +135379,22 @@
     "prezzi": [
       {
         "tipo": "Benzina",
-        "prezzo": 1.869,
+        "prezzo": 1.859,
         "modalita": "Servito"
       },
       {
         "tipo": "Benzina",
-        "prezzo": 1.869,
+        "prezzo": 1.859,
         "modalita": "Self"
       },
       {
         "tipo": "Gasolio",
-        "prezzo": 2.129,
+        "prezzo": 2.119,
         "modalita": "Servito"
       },
       {
         "tipo": "Gasolio",
-        "prezzo": 2.129,
+        "prezzo": 2.119,
         "modalita": "Self"
       }
     ]
@@ -136076,12 +136071,12 @@
     "prezzi": [
       {
         "tipo": "Benzina",
-        "prezzo": 1.849,
+        "prezzo": 1.869,
         "modalita": "Self"
       },
       {
         "tipo": "Gasolio",
-        "prezzo": 2.089,
+        "prezzo": 2.129,
         "modalita": "Self"
       }
     ]
@@ -136228,7 +136223,7 @@
     "prezzi": [
       {
         "tipo": "Benzina",
-        "prezzo": 2.109,
+        "prezzo": 2.108,
         "modalita": "Servito"
       },
       {
@@ -136238,7 +136233,7 @@
       },
       {
         "tipo": "Gasolio",
-        "prezzo": 2.377,
+        "prezzo": 2.376,
         "modalita": "Servito"
       },
       {
@@ -136253,7 +136248,7 @@
       },
       {
         "tipo": "Hi-Q Diesel",
-        "prezzo": 2.627,
+        "prezzo": 2.626,
         "modalita": "Servito"
       },
       {
@@ -136276,7 +136271,7 @@
     "prezzi": [
       {
         "tipo": "Benzina",
-        "prezzo": 2.125,
+        "prezzo": 2.079,
         "modalita": "Servito"
       },
       {
@@ -136286,7 +136281,7 @@
       },
       {
         "tipo": "Gasolio",
-        "prezzo": 2.392,
+        "prezzo": 2.339,
         "modalita": "Servito"
       },
       {
@@ -136301,7 +136296,7 @@
       },
       {
         "tipo": "Hi-Q Diesel",
-        "prezzo": 2.642,
+        "prezzo": 2.589,
         "modalita": "Servito"
       },
       {
@@ -136311,7 +136306,7 @@
       },
       {
         "tipo": "HiQ Perform+",
-        "prezzo": 2.395,
+        "prezzo": 2.349,
         "modalita": "Servito"
       },
       {
@@ -137474,44 +137469,6 @@
     ]
   },
   {
-    "nome": "Q8",
-    "indirizzo": "via ettore fieramosca  250 97100",
-    "lat": "36.90657054797069",
-    "lng": "14.692269265651703",
-    "prezzi": [
-      {
-        "tipo": "Benzina",
-        "prezzo": 2.079,
-        "modalita": "Servito"
-      },
-      {
-        "tipo": "Benzina",
-        "prezzo": 1.869,
-        "modalita": "Self"
-      },
-      {
-        "tipo": "Gasolio",
-        "prezzo": 2.339,
-        "modalita": "Servito"
-      },
-      {
-        "tipo": "Gasolio",
-        "prezzo": 2.129,
-        "modalita": "Self"
-      },
-      {
-        "tipo": "Hi-Q Diesel",
-        "prezzo": 2.589,
-        "modalita": "Servito"
-      },
-      {
-        "tipo": "Hi-Q Diesel",
-        "prezzo": 2.429,
-        "modalita": "Self"
-      }
-    ]
-  },
-  {
     "nome": "Pompe Bianche",
     "indirizzo": "V.le Porta Adige 60 45100",
     "lat": "45.098486222460366",
@@ -138155,12 +138112,12 @@
     "prezzi": [
       {
         "tipo": "Benzina",
-        "prezzo": 1.865,
+        "prezzo": 1.845,
         "modalita": "Servito"
       },
       {
         "tipo": "Gasolio",
-        "prezzo": 2.135,
+        "prezzo": 2.099,
         "modalita": "Servito"
       }
     ]
@@ -140411,12 +140368,12 @@
       },
       {
         "tipo": "Metano",
-        "prezzo": 2.149,
+        "prezzo": 2.199,
         "modalita": "Servito"
       },
       {
         "tipo": "GPL",
-        "prezzo": 0.899,
+        "prezzo": 0.949,
         "modalita": "Servito"
       }
     ]
@@ -141135,22 +141092,22 @@
     "prezzi": [
       {
         "tipo": "Benzina",
-        "prezzo": 2.099,
+        "prezzo": 2.138,
         "modalita": "Servito"
       },
       {
         "tipo": "Benzina",
-        "prezzo": 1.899,
+        "prezzo": 1.938,
         "modalita": "Self"
       },
       {
         "tipo": "Gasolio",
-        "prezzo": 2.355,
+        "prezzo": 2.348,
         "modalita": "Servito"
       },
       {
         "tipo": "Gasolio",
-        "prezzo": 2.155,
+        "prezzo": 2.148,
         "modalita": "Self"
       },
       {
@@ -141528,22 +141485,22 @@
     "prezzi": [
       {
         "tipo": "Benzina",
-        "prezzo": 2.099,
+        "prezzo": 2.139,
         "modalita": "Servito"
       },
       {
         "tipo": "Benzina",
-        "prezzo": 1.899,
+        "prezzo": 1.939,
         "modalita": "Self"
       },
       {
         "tipo": "Gasolio",
-        "prezzo": 2.355,
+        "prezzo": 2.357,
         "modalita": "Servito"
       },
       {
         "tipo": "Gasolio",
-        "prezzo": 2.155,
+        "prezzo": 2.157,
         "modalita": "Self"
       },
       {
@@ -151749,7 +151706,7 @@
       },
       {
         "tipo": "Benzina",
-        "prezzo": 1.859,
+        "prezzo": 1.849,
         "modalita": "Self"
       },
       {
@@ -151759,7 +151716,7 @@
       },
       {
         "tipo": "Gasolio",
-        "prezzo": 2.099,
+        "prezzo": 2.079,
         "modalita": "Self"
       },
       {
@@ -156614,12 +156571,12 @@
     "prezzi": [
       {
         "tipo": "Benzina",
-        "prezzo": 2.219,
+        "prezzo": 2.209,
         "modalita": "Servito"
       },
       {
         "tipo": "Benzina",
-        "prezzo": 1.889,
+        "prezzo": 1.879,
         "modalita": "Self"
       },
       {
@@ -157704,7 +157661,7 @@
       },
       {
         "tipo": "Benzina",
-        "prezzo": 1.817,
+        "prezzo": 1.823,
         "modalita": "Self"
       },
       {
@@ -157714,7 +157671,7 @@
       },
       {
         "tipo": "Gasolio",
-        "prezzo": 2.077,
+        "prezzo": 2.083,
         "modalita": "Self"
       },
       {
@@ -163705,7 +163662,7 @@
       },
       {
         "tipo": "Gasolio",
-        "prezzo": 2.099,
+        "prezzo": 2.079,
         "modalita": "Servito"
       }
     ]
@@ -174694,22 +174651,22 @@
     "prezzi": [
       {
         "tipo": "Benzina",
-        "prezzo": 1.959,
+        "prezzo": 1.949,
         "modalita": "Servito"
       },
       {
         "tipo": "Benzina",
-        "prezzo": 1.959,
+        "prezzo": 1.949,
         "modalita": "Self"
       },
       {
         "tipo": "Gasolio",
-        "prezzo": 2.209,
+        "prezzo": 2.179,
         "modalita": "Servito"
       },
       {
         "tipo": "Gasolio",
-        "prezzo": 2.209,
+        "prezzo": 2.179,
         "modalita": "Self"
       },
       {
@@ -177273,34 +177230,6 @@
     ]
   },
   {
-    "nome": "Quattro Petroli",
-    "indirizzo": "RIO PECIANO 1210 51028",
-    "lat": "44.052187000123",
-    "lng": "10.825659000123",
-    "prezzi": [
-      {
-        "tipo": "Benzina",
-        "prezzo": 1.879,
-        "modalita": "Servito"
-      },
-      {
-        "tipo": "Benzina",
-        "prezzo": 1.879,
-        "modalita": "Self"
-      },
-      {
-        "tipo": "Gasolio",
-        "prezzo": 2.129,
-        "modalita": "Servito"
-      },
-      {
-        "tipo": "Gasolio",
-        "prezzo": 2.129,
-        "modalita": "Self"
-      }
-    ]
-  },
-  {
     "nome": "Tamoil",
     "indirizzo": "Vairano Patenora via Volturno 22 22 81058",
     "lat": "41.335500000123",
@@ -178356,7 +178285,7 @@
       },
       {
         "tipo": "Benzina",
-        "prezzo": 1.899,
+        "prezzo": 1.889,
         "modalita": "Self"
       },
       {
@@ -178366,7 +178295,7 @@
       },
       {
         "tipo": "Gasolio",
-        "prezzo": 2.169,
+        "prezzo": 2.159,
         "modalita": "Self"
       },
       {
@@ -178381,7 +178310,7 @@
       },
       {
         "tipo": "Supreme Diesel",
-        "prezzo": 2.319,
+        "prezzo": 2.309,
         "modalita": "Self"
       }
     ]
@@ -179478,7 +179407,7 @@
       },
       {
         "tipo": "Gasolio",
-        "prezzo": 2.089,
+        "prezzo": 2.099,
         "modalita": "Self"
       }
     ]
@@ -181522,17 +181451,17 @@
     "prezzi": [
       {
         "tipo": "Benzina",
-        "prezzo": 1.789,
+        "prezzo": 1.779,
         "modalita": "Self"
       },
       {
         "tipo": "Gasolio",
-        "prezzo": 2.069,
+        "prezzo": 2.059,
         "modalita": "Self"
       },
       {
         "tipo": "Supreme Diesel",
-        "prezzo": 2.299,
+        "prezzo": 2.259,
         "modalita": "Self"
       }
     ]
@@ -183271,7 +183200,7 @@
     "prezzi": [
       {
         "tipo": "Benzina",
-        "prezzo": 2.079,
+        "prezzo": 2.069,
         "modalita": "Servito"
       },
       {
@@ -184388,7 +184317,7 @@
       },
       {
         "tipo": "Benzina",
-        "prezzo": 1.859,
+        "prezzo": 1.849,
         "modalita": "Self"
       },
       {
@@ -184398,7 +184327,7 @@
       },
       {
         "tipo": "Gasolio",
-        "prezzo": 2.099,
+        "prezzo": 2.079,
         "modalita": "Self"
       },
       {
@@ -184408,7 +184337,7 @@
       },
       {
         "tipo": "Supreme Diesel",
-        "prezzo": 2.299,
+        "prezzo": 2.279,
         "modalita": "Self"
       }
     ]
@@ -202607,12 +202536,12 @@
       },
       {
         "tipo": "Gasolio",
-        "prezzo": 2.511,
+        "prezzo": 2.501,
         "modalita": "Servito"
       },
       {
         "tipo": "Gasolio",
-        "prezzo": 2.189,
+        "prezzo": 2.179,
         "modalita": "Self"
       },
       {
@@ -202632,12 +202561,12 @@
       },
       {
         "tipo": "HVO",
-        "prezzo": 2.481,
+        "prezzo": 2.471,
         "modalita": "Servito"
       },
       {
         "tipo": "HVO",
-        "prezzo": 2.159,
+        "prezzo": 2.149,
         "modalita": "Self"
       }
     ]
@@ -210588,12 +210517,12 @@
     "prezzi": [
       {
         "tipo": "Benzina",
-        "prezzo": 2.039,
+        "prezzo": 2.049,
         "modalita": "Servito"
       },
       {
         "tipo": "Benzina",
-        "prezzo": 1.829,
+        "prezzo": 1.839,
         "modalita": "Self"
       },
       {
@@ -213326,7 +213255,7 @@
     "prezzi": [
       {
         "tipo": "Benzina",
-        "prezzo": 1.969,
+        "prezzo": 1.959,
         "modalita": "Servito"
       },
       {
@@ -226768,12 +226697,12 @@
     "prezzi": [
       {
         "tipo": "Benzina",
-        "prezzo": 1.859,
+        "prezzo": 1.899,
         "modalita": "Self"
       },
       {
         "tipo": "Gasolio",
-        "prezzo": 2.129,
+        "prezzo": 2.159,
         "modalita": "Self"
       }
     ]
@@ -227648,39 +227577,6 @@
         "tipo": "Gasolio",
         "prezzo": 2.099,
         "modalita": "Self"
-      }
-    ]
-  },
-  {
-    "nome": "Esso",
-    "indirizzo": "tangenziale del ducato 440 43126",
-    "lat": "44.78026128759408",
-    "lng": "10.293453701651453",
-    "prezzi": [
-      {
-        "tipo": "Benzina",
-        "prezzo": 2.029,
-        "modalita": "Servito"
-      },
-      {
-        "tipo": "Benzina",
-        "prezzo": 1.879,
-        "modalita": "Self"
-      },
-      {
-        "tipo": "Gasolio",
-        "prezzo": 2.319,
-        "modalita": "Servito"
-      },
-      {
-        "tipo": "Gasolio",
-        "prezzo": 2.169,
-        "modalita": "Self"
-      },
-      {
-        "tipo": "Supreme Diesel",
-        "prezzo": 2.499,
-        "modalita": "Servito"
       }
     ]
   },
@@ -233312,39 +233208,6 @@
         "tipo": "Gasolio",
         "prezzo": 2.459,
         "modalita": "Self"
-      }
-    ]
-  },
-  {
-    "nome": "Loro",
-    "indirizzo": "Via Livenza  33070",
-    "lat": "45.888039463161945",
-    "lng": "12.553084635581966",
-    "prezzi": [
-      {
-        "tipo": "Benzina",
-        "prezzo": 1.839,
-        "modalita": "Servito"
-      },
-      {
-        "tipo": "Gasolio",
-        "prezzo": 2.139,
-        "modalita": "Servito"
-      },
-      {
-        "tipo": "GPL",
-        "prezzo": 0.839,
-        "modalita": "Servito"
-      },
-      {
-        "tipo": "Benzina Energy 98 ottani",
-        "prezzo": 1.979,
-        "modalita": "Servito"
-      },
-      {
-        "tipo": "Gasolio Energy D",
-        "prezzo": 2.279,
-        "modalita": "Servito"
       }
     ]
   },
@@ -244744,24 +244607,6 @@
   },
   {
     "nome": "Pompe Bianche",
-    "indirizzo": "PIANO FONTI 52 66016",
-    "lat": "42.1910579",
-    "lng": "14.2585172",
-    "prezzi": [
-      {
-        "tipo": "Benzina",
-        "prezzo": 1.869,
-        "modalita": "Self"
-      },
-      {
-        "tipo": "Gasolio",
-        "prezzo": 2.137,
-        "modalita": "Self"
-      }
-    ]
-  },
-  {
-    "nome": "Pompe Bianche",
     "indirizzo": "BORGO PALAZZO 236 24125",
     "lat": "45.6902668",
     "lng": "9.7170418",
@@ -249204,12 +249049,12 @@
       },
       {
         "tipo": "Gasolio",
-        "prezzo": 2.138,
+        "prezzo": 2.098,
         "modalita": "Servito"
       },
       {
         "tipo": "Gasolio",
-        "prezzo": 2.138,
+        "prezzo": 2.098,
         "modalita": "Self"
       },
       {
@@ -251903,12 +251748,12 @@
       },
       {
         "tipo": "Gasolio",
-        "prezzo": 2.078,
+        "prezzo": 2.075,
         "modalita": "Servito"
       },
       {
         "tipo": "Gasolio",
-        "prezzo": 2.078,
+        "prezzo": 2.075,
         "modalita": "Self"
       }
     ]
@@ -252300,12 +252145,12 @@
       },
       {
         "tipo": "Gasolio",
-        "prezzo": 2.179,
+        "prezzo": 2.169,
         "modalita": "Servito"
       },
       {
         "tipo": "Gasolio",
-        "prezzo": 2.179,
+        "prezzo": 2.169,
         "modalita": "Self"
       }
     ]
@@ -258714,12 +258559,12 @@
     "prezzi": [
       {
         "tipo": "Benzina",
-        "prezzo": 1.865,
+        "prezzo": 1.885,
         "modalita": "Servito"
       },
       {
         "tipo": "Benzina",
-        "prezzo": 1.865,
+        "prezzo": 1.885,
         "modalita": "Self"
       },
       {
@@ -261445,7 +261290,7 @@
     "prezzi": [
       {
         "tipo": "Benzina",
-        "prezzo": 2.158,
+        "prezzo": 2.119,
         "modalita": "Servito"
       },
       {
@@ -261455,7 +261300,7 @@
       },
       {
         "tipo": "Gasolio",
-        "prezzo": 2.424,
+        "prezzo": 2.379,
         "modalita": "Servito"
       },
       {
@@ -261470,7 +261315,7 @@
       },
       {
         "tipo": "Hi-Q Diesel",
-        "prezzo": 2.674,
+        "prezzo": 2.629,
         "modalita": "Servito"
       },
       {
@@ -263853,12 +263698,12 @@
     "prezzi": [
       {
         "tipo": "Benzina",
-        "prezzo": 1.837,
+        "prezzo": 1.857,
         "modalita": "Servito"
       },
       {
         "tipo": "Benzina",
-        "prezzo": 1.837,
+        "prezzo": 1.847,
         "modalita": "Self"
       },
       {
@@ -267143,12 +266988,12 @@
     "prezzi": [
       {
         "tipo": "Benzina",
-        "prezzo": 1.879,
+        "prezzo": 1.869,
         "modalita": "Servito"
       },
       {
         "tipo": "Gasolio",
-        "prezzo": 2.159,
+        "prezzo": 2.129,
         "modalita": "Servito"
       },
       {
@@ -271836,7 +271681,7 @@
       },
       {
         "tipo": "Gasolio",
-        "prezzo": 2.109,
+        "prezzo": 2.089,
         "modalita": "Self"
       },
       {
@@ -271846,7 +271691,7 @@
       },
       {
         "tipo": "Supreme Diesel",
-        "prezzo": 2.229,
+        "prezzo": 2.209,
         "modalita": "Self"
       }
     ]
@@ -274307,44 +274152,6 @@
         "tipo": "GPL",
         "prezzo": 0.819,
         "modalita": "Servito"
-      }
-    ]
-  },
-  {
-    "nome": "Agip Eni",
-    "indirizzo": "GIULIO CESARE 216/A 10154",
-    "lat": "45.10079993275946",
-    "lng": "7.699961161106564",
-    "prezzi": [
-      {
-        "tipo": "Benzina",
-        "prezzo": 2.2,
-        "modalita": "Servito"
-      },
-      {
-        "tipo": "Benzina",
-        "prezzo": 1.99,
-        "modalita": "Self"
-      },
-      {
-        "tipo": "Gasolio",
-        "prezzo": 2.4,
-        "modalita": "Servito"
-      },
-      {
-        "tipo": "Gasolio",
-        "prezzo": 2.19,
-        "modalita": "Self"
-      },
-      {
-        "tipo": "Blue Diesel",
-        "prezzo": 2.5,
-        "modalita": "Servito"
-      },
-      {
-        "tipo": "Blue Diesel",
-        "prezzo": 2.29,
-        "modalita": "Self"
       }
     ]
   },
@@ -280975,7 +280782,7 @@
       },
       {
         "tipo": "Benzina",
-        "prezzo": 1.859,
+        "prezzo": 1.849,
         "modalita": "Self"
       },
       {
@@ -280985,7 +280792,7 @@
       },
       {
         "tipo": "Gasolio",
-        "prezzo": 2.099,
+        "prezzo": 2.079,
         "modalita": "Self"
       },
       {
@@ -280995,7 +280802,7 @@
       },
       {
         "tipo": "Supreme Diesel",
-        "prezzo": 2.299,
+        "prezzo": 2.279,
         "modalita": "Self"
       }
     ]
@@ -282984,12 +282791,12 @@
     "prezzi": [
       {
         "tipo": "Benzina",
-        "prezzo": 1.886,
+        "prezzo": 1.875,
         "modalita": "Self"
       },
       {
         "tipo": "Gasolio",
-        "prezzo": 2.165,
+        "prezzo": 2.135,
         "modalita": "Self"
       }
     ]
@@ -283048,22 +282855,22 @@
     "prezzi": [
       {
         "tipo": "Benzina",
-        "prezzo": 1.919,
+        "prezzo": 1.939,
         "modalita": "Servito"
       },
       {
         "tipo": "Benzina",
-        "prezzo": 1.899,
+        "prezzo": 1.919,
         "modalita": "Self"
       },
       {
         "tipo": "Gasolio",
-        "prezzo": 2.169,
+        "prezzo": 2.189,
         "modalita": "Servito"
       },
       {
         "tipo": "Gasolio",
-        "prezzo": 2.149,
+        "prezzo": 2.169,
         "modalita": "Self"
       },
       {
@@ -285314,22 +285121,22 @@
     "prezzi": [
       {
         "tipo": "Benzina",
-        "prezzo": 1.879,
+        "prezzo": 1.899,
         "modalita": "Servito"
       },
       {
         "tipo": "Benzina",
-        "prezzo": 1.879,
+        "prezzo": 1.899,
         "modalita": "Self"
       },
       {
         "tipo": "Gasolio",
-        "prezzo": 2.129,
+        "prezzo": 2.149,
         "modalita": "Servito"
       },
       {
         "tipo": "Gasolio",
-        "prezzo": 2.129,
+        "prezzo": 2.149,
         "modalita": "Self"
       }
     ]
@@ -288325,12 +288132,12 @@
     "prezzi": [
       {
         "tipo": "Benzina",
-        "prezzo": 1.859,
+        "prezzo": 1.879,
         "modalita": "Servito"
       },
       {
         "tipo": "Benzina",
-        "prezzo": 1.859,
+        "prezzo": 1.879,
         "modalita": "Self"
       },
       {
@@ -289375,7 +289182,7 @@
     "prezzi": [
       {
         "tipo": "Benzina",
-        "prezzo": 2.11,
+        "prezzo": 2.1,
         "modalita": "Servito"
       },
       {
@@ -289385,12 +289192,12 @@
       },
       {
         "tipo": "Gasolio",
-        "prezzo": 2.34,
+        "prezzo": 2.33,
         "modalita": "Servito"
       },
       {
         "tipo": "Gasolio",
-        "prezzo": 2.14,
+        "prezzo": 2.13,
         "modalita": "Self"
       }
     ]
@@ -295791,7 +295598,7 @@
     "prezzi": [
       {
         "tipo": "Benzina",
-        "prezzo": 1.789,
+        "prezzo": 1.799,
         "modalita": "Servito"
       },
       {
@@ -301011,7 +300818,7 @@
       },
       {
         "tipo": "Benzina Shell V Power",
-        "prezzo": 2.199,
+        "prezzo": 2.129,
         "modalita": "Self"
       },
       {
@@ -303364,12 +303171,12 @@
       },
       {
         "tipo": "Gasolio",
-        "prezzo": 2.499,
+        "prezzo": 2.289,
         "modalita": "Servito"
       },
       {
         "tipo": "Gasolio",
-        "prezzo": 2.299,
+        "prezzo": 2.089,
         "modalita": "Self"
       },
       {
@@ -304297,12 +304104,12 @@
       },
       {
         "tipo": "Gasolio",
-        "prezzo": 2.279,
+        "prezzo": 2.269,
         "modalita": "Servito"
       },
       {
         "tipo": "Gasolio",
-        "prezzo": 2.099,
+        "prezzo": 2.089,
         "modalita": "Self"
       }
     ]
@@ -307269,7 +307076,7 @@
       },
       {
         "tipo": "Benzina",
-        "prezzo": 1.859,
+        "prezzo": 1.849,
         "modalita": "Self"
       },
       {
@@ -307279,7 +307086,7 @@
       },
       {
         "tipo": "Gasolio",
-        "prezzo": 2.119,
+        "prezzo": 2.099,
         "modalita": "Self"
       },
       {
@@ -312786,12 +312593,12 @@
     "prezzi": [
       {
         "tipo": "Benzina",
-        "prezzo": 1.829,
+        "prezzo": 1.859,
         "modalita": "Self"
       },
       {
         "tipo": "Gasolio",
-        "prezzo": 2.089,
+        "prezzo": 2.099,
         "modalita": "Self"
       }
     ]
@@ -314333,12 +314140,12 @@
     "prezzi": [
       {
         "tipo": "Benzina",
-        "prezzo": 2.179,
+        "prezzo": 2.199,
         "modalita": "Servito"
       },
       {
         "tipo": "Benzina",
-        "prezzo": 1.879,
+        "prezzo": 1.899,
         "modalita": "Self"
       },
       {
@@ -316778,12 +316585,12 @@
       },
       {
         "tipo": "Gasolio",
-        "prezzo": 2.319,
+        "prezzo": 2.299,
         "modalita": "Servito"
       },
       {
         "tipo": "Gasolio",
-        "prezzo": 2.119,
+        "prezzo": 2.099,
         "modalita": "Self"
       },
       {
@@ -321244,7 +321051,7 @@
       },
       {
         "tipo": "Gasolio",
-        "prezzo": 2.157,
+        "prezzo": 2.117,
         "modalita": "Self"
       }
     ]
@@ -322668,22 +322475,22 @@
     "prezzi": [
       {
         "tipo": "Benzina",
-        "prezzo": 2.089,
+        "prezzo": 2.079,
         "modalita": "Servito"
       },
       {
         "tipo": "Benzina",
-        "prezzo": 1.829,
+        "prezzo": 1.819,
         "modalita": "Self"
       },
       {
         "tipo": "Gasolio",
-        "prezzo": 2.359,
+        "prezzo": 2.339,
         "modalita": "Servito"
       },
       {
         "tipo": "Gasolio",
-        "prezzo": 2.099,
+        "prezzo": 2.079,
         "modalita": "Self"
       }
     ]
@@ -324460,12 +324267,12 @@
     "prezzi": [
       {
         "tipo": "Benzina",
-        "prezzo": 1.979,
+        "prezzo": 1.969,
         "modalita": "Self"
       },
       {
         "tipo": "Gasolio",
-        "prezzo": 2.279,
+        "prezzo": 2.269,
         "modalita": "Self"
       }
     ]
@@ -328864,7 +328671,7 @@
       },
       {
         "tipo": "Benzina",
-        "prezzo": 1.885,
+        "prezzo": 1.875,
         "modalita": "Self"
       },
       {
@@ -328874,7 +328681,7 @@
       },
       {
         "tipo": "Gasolio",
-        "prezzo": 2.145,
+        "prezzo": 2.135,
         "modalita": "Self"
       },
       {
@@ -328884,7 +328691,7 @@
       },
       {
         "tipo": "Blue Diesel",
-        "prezzo": 2.305,
+        "prezzo": 2.245,
         "modalita": "Self"
       },
       {
@@ -331016,12 +330823,12 @@
     "prezzi": [
       {
         "tipo": "Benzina",
-        "prezzo": 1.869,
+        "prezzo": 1.849,
         "modalita": "Self"
       },
       {
         "tipo": "Gasolio",
-        "prezzo": 2.139,
+        "prezzo": 2.129,
         "modalita": "Self"
       }
     ]
@@ -339196,12 +339003,12 @@
       },
       {
         "tipo": "Gasolio",
-        "prezzo": 2.349,
+        "prezzo": 2.348,
         "modalita": "Servito"
       },
       {
         "tipo": "Gasolio",
-        "prezzo": 2.149,
+        "prezzo": 2.148,
         "modalita": "Self"
       },
       {
@@ -341699,12 +341506,12 @@
       },
       {
         "tipo": "Gasolio",
-        "prezzo": 2.299,
+        "prezzo": 2.279,
         "modalita": "Servito"
       },
       {
         "tipo": "Gasolio",
-        "prezzo": 2.099,
+        "prezzo": 2.079,
         "modalita": "Self"
       }
     ]
@@ -343158,7 +342965,7 @@
       },
       {
         "tipo": "Benzina",
-        "prezzo": 1.879,
+        "prezzo": 1.869,
         "modalita": "Self"
       },
       {
@@ -343168,7 +342975,7 @@
       },
       {
         "tipo": "Gasolio",
-        "prezzo": 2.139,
+        "prezzo": 2.129,
         "modalita": "Self"
       }
     ]
@@ -344361,12 +344168,12 @@
       },
       {
         "tipo": "Gasolio",
-        "prezzo": 2.129,
+        "prezzo": 2.109,
         "modalita": "Servito"
       },
       {
         "tipo": "Gasolio",
-        "prezzo": 2.079,
+        "prezzo": 2.059,
         "modalita": "Self"
       },
       {
@@ -345587,22 +345394,22 @@
     "prezzi": [
       {
         "tipo": "Benzina",
-        "prezzo": 2.055,
+        "prezzo": 2.059,
         "modalita": "Servito"
       },
       {
         "tipo": "Benzina",
-        "prezzo": 1.855,
+        "prezzo": 1.859,
         "modalita": "Self"
       },
       {
         "tipo": "Gasolio",
-        "prezzo": 2.265,
+        "prezzo": 2.269,
         "modalita": "Servito"
       },
       {
         "tipo": "Gasolio",
-        "prezzo": 2.065,
+        "prezzo": 2.069,
         "modalita": "Self"
       },
       {
@@ -347269,12 +347076,12 @@
       },
       {
         "tipo": "Gasolio",
-        "prezzo": 2.179,
+        "prezzo": 2.159,
         "modalita": "Servito"
       },
       {
         "tipo": "Gasolio",
-        "prezzo": 2.079,
+        "prezzo": 2.059,
         "modalita": "Self"
       },
       {
@@ -348659,7 +348466,7 @@
       },
       {
         "tipo": "Benzina",
-        "prezzo": 1.879,
+        "prezzo": 1.869,
         "modalita": "Self"
       },
       {
@@ -348669,7 +348476,7 @@
       },
       {
         "tipo": "Gasolio",
-        "prezzo": 2.139,
+        "prezzo": 2.129,
         "modalita": "Self"
       }
     ]
@@ -351499,17 +351306,17 @@
     "prezzi": [
       {
         "tipo": "Benzina",
-        "prezzo": 1.839,
+        "prezzo": 1.829,
         "modalita": "Self"
       },
       {
         "tipo": "Gasolio",
-        "prezzo": 2.089,
+        "prezzo": 2.079,
         "modalita": "Self"
       },
       {
         "tipo": "Supreme Diesel",
-        "prezzo": 2.289,
+        "prezzo": 2.279,
         "modalita": "Self"
       }
     ]
@@ -353036,12 +352843,12 @@
     "prezzi": [
       {
         "tipo": "Benzina",
-        "prezzo": 1.844,
+        "prezzo": 1.839,
         "modalita": "Self"
       },
       {
         "tipo": "Gasolio",
-        "prezzo": 2.109,
+        "prezzo": 2.099,
         "modalita": "Self"
       },
       {
@@ -354057,24 +353864,6 @@
       {
         "tipo": "Gasolio",
         "prezzo": 2.119,
-        "modalita": "Self"
-      }
-    ]
-  },
-  {
-    "nome": "Pompe Bianche",
-    "indirizzo": "Via Pozzetto 12  35030",
-    "lat": "45.3937107",
-    "lng": "11.6659099",
-    "prezzi": [
-      {
-        "tipo": "Benzina",
-        "prezzo": 1.825,
-        "modalita": "Self"
-      },
-      {
-        "tipo": "Gasolio",
-        "prezzo": 2.115,
         "modalita": "Self"
       }
     ]
@@ -356530,12 +356319,12 @@
     "prezzi": [
       {
         "tipo": "Benzina",
-        "prezzo": 1.979,
+        "prezzo": 1.999,
         "modalita": "Servito"
       },
       {
         "tipo": "Benzina",
-        "prezzo": 1.879,
+        "prezzo": 1.899,
         "modalita": "Self"
       },
       {
@@ -364117,13 +363906,28 @@
     "prezzi": [
       {
         "tipo": "Benzina",
+        "prezzo": 2.125,
+        "modalita": "Servito"
+      },
+      {
+        "tipo": "Benzina",
         "prezzo": 1.87,
         "modalita": "Self"
       },
       {
         "tipo": "Gasolio",
+        "prezzo": 2.405,
+        "modalita": "Servito"
+      },
+      {
+        "tipo": "Gasolio",
         "prezzo": 2.13,
         "modalita": "Self"
+      },
+      {
+        "tipo": "GPL",
+        "prezzo": 0.834,
+        "modalita": "Servito"
       },
       {
         "tipo": "Blue Super",
@@ -364134,6 +363938,11 @@
         "tipo": "Blue Super",
         "prezzo": 2.02,
         "modalita": "Self"
+      },
+      {
+        "tipo": "Blue Diesel",
+        "prezzo": 2.505,
+        "modalita": "Servito"
       },
       {
         "tipo": "Blue Diesel",
